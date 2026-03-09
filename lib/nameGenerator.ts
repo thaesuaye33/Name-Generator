@@ -66,20 +66,20 @@ function seededIndex(seed: number, max: number): number {
   return seed % max;
 }
 
-function filterByGender(
-  list: Array<{ gender: string }>,
+function filterByGender<T extends { gender: string }>(
+  list: T[],
   preference: string
-): typeof list {
+): T[] {
   if (preference === "any") return list;
   return list.filter(
     (item) => item.gender === preference || item.gender === "neutral"
   );
 }
 
-function filterByStyle(
-  list: Array<{ style: string }>,
+function filterByStyle<T extends { style: string }>(
+  list: T[],
   preference: string
-): typeof list {
+): T[] {
   return list.filter(
     (item) => item.style === preference || item.style === "modern"
   );
