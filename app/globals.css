@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pastel-pink: #ffb5c2;
+  --pastel-lavender: #e8d5f2;
+  --pastel-mint: #b8e8d4;
+  --pastel-peach: #ffdab9;
+  --pastel-sky: #b5d8ff;
+  --pastel-lilac: #d4c4f0;
+  --neon-pink: #ff6b9d;
+  --neon-purple: #c44dff;
+  --neon-cyan: #00e5ff;
+}
+
+body {
+  @apply antialiased text-gray-800 bg-gradient-to-br from-pastel-lavender/40 via-white to-pastel-pink/30 min-h-screen;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Smooth scroll for quiz steps */
+.scroll-smooth-inline {
+  scroll-behavior: smooth;
+}

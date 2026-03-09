@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seoul Persona — Open App</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e8d5f2 0%, #ffb5c2 100%);
+      padding: 1.5rem;
+    }
+    .card {
+      background: rgba(255,255,255,0.9);
+      border-radius: 1.5rem;
+      padding: 2rem;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    }
+    h1 { margin: 0 0 0.5rem; font-size: 1.5rem; color: #333; }
+    p { color: #555; margin: 0 0 1.5rem; font-size: 0.95rem; }
+    a.btn {
+      display: inline-block;
+      padding: 0.85rem 1.75rem;
+      background: linear-gradient(90deg, #ff6b9d, #c44dff);
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 0.75rem;
+      margin: 0.25rem;
+    }
+    a.btn:hover { opacity: 0.95; }
+    .note { font-size: 0.8rem; color: #777; margin-top: 1rem; }
+    .note a { color: #c44dff; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Seoul Persona</h1>
+    <p>Discover your Korean name & K‑Pop persona. Open the app below.</p>
+    <a href="http://localhost:3000" class="btn" target="_blank" rel="noopener">Open app (port 3000)</a>
+    <a href="http://localhost:3001" class="btn" target="_blank" rel="noopener">Open app (port 3001)</a>
+    <p class="note">Run <code>npm run dev</code> in the project folder first. If port 3000 is in use, the app may run on 3001.</p>
+  </div>
+</body>
+</html>
